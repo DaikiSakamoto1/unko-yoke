@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: unko-yoke
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
